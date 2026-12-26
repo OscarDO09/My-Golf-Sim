@@ -1,0 +1,10 @@
+
+{
+  "name": "MY GOLF SIM",
+  "short_name": "Golf Sim",
+  "start_url": "../",
+  "display": "standalone",
+  "background_color": "#0b1712",
+  "theme_color": "#10251d",
+  "description": "My private golf simulator"
+}
