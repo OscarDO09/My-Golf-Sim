@@ -1,0 +1,161 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1712;
+  color: #f2f1e9;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #34503e;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.status {
+  color: #b9d77a;
+  font-size: 10px;
+}
+
+.hero {
+  padding: 40px 0 25px;
+}
+
+.hero p {
+  color: #b9d77a;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+h1 {
+  font-size: 43px;
+  line-height: 1.1;
+}
+
+h1 em {
+  color: #b9d77a;
+  font-style: normal;
+}
+
+.hero span {
+  color: #aab8ad;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #34503e;
+  border-radius: 12px;
+  padding: 12px;
+  background: #14251c;
+  color: white;
+}
+
+nav button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+nav svg {
+  width: 16px;
+}
+
+.panel {
+  background: #14251c;
+  border: 1px solid #34503e;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+.camera {
+  height: 220px;
+  background: #08110c;
+  border: 1px solid #34503e;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #b9d77a;
+  margin: 15px 0;
+}
+
+.camera p {
+  color: white;
+}
+
+.camera small {
+  color: #9bad9f;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-size: 12px;
+  color: #b9d77a;
+}
+
+select {
+  width: 100%;
+  padding: 13px;
+  background: #0b1712;
+  color: white;
+  border: 1px solid #34503e;
+  border-radius: 10px;
+}
+
+.start {
+  width: 100%;
+  margin-top: 15px;
+  background: #b9d77a;
+  color: #14251c;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.course {
+  background: #203d2a;
+  border-radius: 12px;
+  padding: 50px 15px;
+  text-align: center;
+  font-size: 20px;
+}
+
+footer {
+  color: #718578;
+  text-align: center;
+  font-size: 10px;
+  padding: 25px 0;
+}
